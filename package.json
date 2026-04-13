@@ -1,0 +1,12 @@
+{
+  "name": "bun-worker-sqlite-exit-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "bun repro.js",
+    "repro:loop": "bun run-loop.js"
+  },
+  "engines": {
+    "bun": "1.3.12"
+  }
+}
