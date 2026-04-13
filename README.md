@@ -36,7 +36,6 @@ panic: Segmentation fault at address 0x0
 
 ## Notes
 
-- No PocketBun code is involved.
 - No SQLite queries are required.
 - `new Database(":memory:")` alone is enough.
 - The crash has reproduced on macOS locally and on GitHub Actions `macos-latest`.
